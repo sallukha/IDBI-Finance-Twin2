@@ -3,6 +3,7 @@ import path from "path";
 import dotenv from "dotenv";
 import cors from "cors";
 import { createServer as createViteServer } from "vite";
+import { DB } from "./src/server/db.js";
 
 // Load environment variables
 dotenv.config();
@@ -24,6 +25,9 @@ async function startServer() {
     allowedHeaders: ["Content-Type", "Authorization", "X-Requested-With", "Accept"],
     credentials: true
   }));
+
+  // Initialize database connection and data cache
+  await DB.init();
 
   // Body parsers
   app.use(express.json());
