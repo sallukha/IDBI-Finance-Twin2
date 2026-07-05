@@ -1,0 +1,8 @@
+{
+  "appId": "com.finbuddy.app",
+  "appName": "FinBuddy AI",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

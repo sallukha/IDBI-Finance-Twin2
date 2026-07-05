@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "admin@finbuddy.ai",
+      "passwordHash": "$2a$10$9vP8uOAnbVfA5U9eM4E7e.E9f.QGvIUn3/P8IuOAnbVfA5U9eM4E7e",
+      "fullName": "FinBuddy Administrator",
+      "age": 35,
+      "salary": 150000,
+      "riskLevel": "Medium",
+      "verified": true,
+      "createdAt": "2026-07-05T09:13:36.095Z",
+      "isAdmin": true
+    },
+    {
+      "id": "user-demo",
+      "email": "demo@finbuddy.ai",
+      "passwordHash": "$2a$10$8L/5f6AHeKfeR/8gKeV.euUjMInpIuOAnbVfA5U9eM4E7e.G9f.QGv",
+      "fullName": "Sallu Khan",
+      "age": 26,
+      "salary": 85000,
+      "riskLevel": "High",
+      "verified": true,
+      "createdAt": "2026-07-05T09:13:36.095Z",
+      "isAdmin": false
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "userId": "user-demo",
+      "amount": 1200,
+      "category": "Food",
+      "date": "2026-06-25",
+      "description": "Weekly Grocery at Metro"
+    },
+    {
+      "id": "e2",
+      "userId": "user-demo",
+      "amount": 4500,
+      "category": "Rent",
+      "date": "2026-06-01",
+      "description": "June Rent Payment"
+    },
+    {
+      "id": "e3",
+      "userId": "user-demo",
+      "amount": 1500,
+      "category": "Bills",
+      "date": "2026-06-10",
+      "description": "Electricity & Wi-Fi"
+    },
+    {
+      "id": "e4",
+      "userId": "user-demo",
+      "amount": 2000,
+      "category": "Shopping",
+      "date": "2026-06-18",
+      "description": "Zara Brand Clothing"
+    },
+    {
+      "id": "e5",
+      "userId": "user-demo",
+      "amount": 800,
+      "category": "Travel",
+      "date": "2026-06-20",
+      "description": "Uber Rides"
+    },
+    {
+      "id": "e6",
+      "userId": "user-demo",
+      "amount": 3500,
+      "category": "Entertainment",
+      "date": "2026-06-22",
+      "description": "Premium Concert Ticket"
+    },
+    {
+      "id": "e7",
+      "userId": "user-demo",
+      "amount": 6000,
+      "category": "Medical",
+      "date": "2026-06-28",
+      "description": "Dental Checkup & Medicines"
+    }
+  ],
+  "incomes": [
+    {
+      "id": "i1",
+      "userId": "user-demo",
+      "amount": 85000,
+      "category": "Salary",
+      "date": "2026-06-01",
+      "description": "Monthly Corporate Salary"
+    },
+    {
+      "id": "i2",
+      "userId": "user-demo",
+      "amount": 12000,
+      "category": "Freelance",
+      "date": "2026-06-15",
+      "description": "UI Design Project Deliverable"
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "userId": "user-demo",
+      "title": "Emergency Fund",
+      "targetAmount": 50000,
+      "currentAmount": 35000,
+      "category": "Emergency Fund",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "g2",
+      "userId": "user-demo",
+      "title": "New Laptop",
+      "targetAmount": 120000,
+      "currentAmount": 45000,
+      "category": "Laptop",
+      "deadline": "2026-10-15"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "user-demo",
+      "message": "Salary of ₹85,000 received successfully!",
+      "type": "success",
+      "date": "2026-06-01T10:00:00Z",
+      "read": false
+    },
+    {
+      "id": "n2",
+      "userId": "user-demo",
+      "message": "Monthly budget alert: You spent 85% of your food budget.",
+      "type": "warning",
+      "date": "2026-06-25T15:30:00Z",
+      "read": false
+    },
+    {
+      "id": "n3",
+      "userId": "user-demo",
+      "message": "Emergency Fund Goal is now 70% completed! Keep it up.",
+      "type": "info",
+      "date": "2026-06-28T09:00:00Z",
+      "read": true
+    }
+  ],
+  "chats": [
+    {
+      "id": "c1",
+      "userId": "user-demo",
+      "message": "Hi FinBuddy! Can you help me plan my savings?",
+      "sender": "user",
+      "timestamp": "2026-07-05T09:13:36.095Z"
+    },
+    {
+      "id": "c2",
+      "userId": "user-demo",
+      "message": "Hello Sallu! I'm your FinBuddy AI Coach. Based on your current income of ₹97,000 and expenses of ₹19,500, you have a solid savings rate of nearly 80%! I would suggest putting ₹30,000 of your surplus into a Mutual Fund SIP. Would you like to see a custom SIP recommendation?",
+      "sender": "ai",
+      "timestamp": "2026-07-05T09:13:36.095Z"
+    }
+  ]
+}
